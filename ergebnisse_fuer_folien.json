@@ -1,0 +1,140 @@
+{
+  "n_alle": 40560,
+  "n_audio": 2000,
+  "n_hits": 1000,
+  "n_flops": 1000,
+  "pro_jahrzehnt": {
+    "Flops": {
+      "60s": 132,
+      "70s": 175,
+      "80s": 179,
+      "90s": 181,
+      "00s": 167,
+      "10s": 166
+    },
+    "Hits": {
+      "60s": 167,
+      "70s": 157,
+      "80s": 171,
+      "90s": 158,
+      "00s": 178,
+      "10s": 169
+    }
+  },
+  "aufteilung": {
+    "training": 1392,
+    "validierung": 322,
+    "test": 286
+  },
+  "vergleich": [
+    {
+      "Modell": "Raten",
+      "Accuracy": 0.5314685314685315,
+      "± 95%-KI": 0.0578337315562172,
+      "ROC-AUC": 0.552091516103692
+    },
+    {
+      "Modell": "Logistische Regression (Kennzahlen)",
+      "Accuracy": 0.6853146853146853,
+      "± 95%-KI": 0.05382156378845888,
+      "ROC-AUC": 0.7566280439905734
+    },
+    {
+      "Modell": "FFNN (Kennzahlen)",
+      "Accuracy": 0.6888111888111889,
+      "± 95%-KI": 0.05365808116517772,
+      "ROC-AUC": 0.782109190887667
+    },
+    {
+      "Modell": "CNN (Mel-Spektrogramm)",
+      "Accuracy": 0.7867132867132867,
+      "± 95%-KI": 0.047474805945636224,
+      "ROC-AUC": 0.8566378633150039
+    }
+  ],
+  "gewichte": {
+    "instrumentalness": -1.024,
+    "energy": -0.485,
+    "acousticness": -0.474,
+    "speechiness": -0.279,
+    "duration_ms": -0.077,
+    "chorus_hit": -0.039,
+    "liveness": -0.034,
+    "sections": -0.031,
+    "key": 0.036,
+    "tempo": 0.059,
+    "time_signature": 0.059,
+    "valence": 0.095,
+    "mode": 0.178,
+    "loudness": 0.569,
+    "danceability": 0.59
+  },
+  "zeitreise": {
+    "alt_auf_2010er": 0.7418839808408728,
+    "neu_auf_2010er": 0.7924427887174029
+  },
+  "hit_trends": {
+    "danceability": {
+      "60s": 0.53,
+      "70s": 0.571,
+      "80s": 0.625,
+      "90s": 0.65,
+      "00s": 0.63,
+      "10s": 0.643
+    },
+    "energy": {
+      "60s": 0.511,
+      "70s": 0.586,
+      "80s": 0.655,
+      "90s": 0.658,
+      "00s": 0.716,
+      "10s": 0.68
+    },
+    "valence": {
+      "60s": 0.663,
+      "70s": 0.665,
+      "80s": 0.657,
+      "90s": 0.581,
+      "00s": 0.553,
+      "10s": 0.492
+    },
+    "acousticness": {
+      "60s": 0.537,
+      "70s": 0.34,
+      "80s": 0.202,
+      "90s": 0.169,
+      "00s": 0.147,
+      "10s": 0.163
+    }
+  },
+  "hit_dauer_min": {
+    "60s": 2.76,
+    "70s": 3.9,
+    "80s": 4.29,
+    "90s": 4.39,
+    "00s": 3.98,
+    "10s": 3.66
+  },
+  "mittelwerte_hit_flop": {
+    "Flop": {
+      "danceability": 0.478,
+      "energy": 0.535,
+      "valence": 0.475,
+      "acousticness": 0.448,
+      "instrumentalness": 0.278,
+      "speechiness": 0.076
+    },
+    "Hit": {
+      "danceability": 0.601,
+      "energy": 0.624,
+      "valence": 0.61,
+      "acousticness": 0.282,
+      "instrumentalness": 0.031,
+      "speechiness": 0.069
+    }
+  },
+  "epochen": {
+    "ffnn": 23,
+    "cnn": 60
+  }
+}
